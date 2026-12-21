@@ -1,5 +1,6 @@
 ------- OpenFAST INPUT FILE ------------------------------------------- 
 IEA 15 MW offshore reference model on UMaine VolturnUS-S semi-submersible floating platform
+Standard      InputFormat     - Format of this file (switch) {Standard: module switches and input files; FreeForm: module and connection tables}
 ---------------------- SIMULATION CONTROL -------------------------------------- 
 False                  Echo        - Echo input data to <RootName>.ech (flag) 
 "FATAL"                AbortLevel  - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"} 

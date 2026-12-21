@@ -1,5 +1,6 @@
 ------- OpenFAST EXAMPLE INPUT FILE -------------------------------------------
 FAST Certification Test #15: SWRT 3-bladed upwind turbine with many DOFs, variable speed control, free yaw, tail-furl, EOG01 event
+Standard      InputFormat     - Format of this file (switch) {Standard: module switches and input files; FreeForm: module and connection tables}
 ---------------------- SIMULATION CONTROL --------------------------------------
 True          Echo            - Echo input data to <RootName>.ech (flag)
 "FATAL"       AbortLevel      - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"}

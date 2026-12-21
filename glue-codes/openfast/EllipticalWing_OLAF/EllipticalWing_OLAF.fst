@@ -1,5 +1,6 @@
 ------- OpenFAST EXAMPLE INPUT FILE -------------------------------------------
 Elliptical wing test case for OLAF free vortex wake in AeroDyn
+Standard      InputFormat     - Format of this file (switch) {Standard: module switches and input files; FreeForm: module and connection tables}
 ---------------------- SIMULATION CONTROL --------------------------------------
 True          Echo            - Echo input data to <RootName>.ech (flag)
 "FATAL"       AbortLevel      - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"}

@@ -1,5 +1,6 @@
 ------- OpenFAST EXAMPLE INPUT FILE -------------------------------------------
 FAST Certification Test #04: AWT-27CR2 with many DOFs with free yaw and FF turbulence.
+Standard      InputFormat     - Format of this file (switch) {Standard: module switches and input files; FreeForm: module and connection tables}
 ---------------------- SIMULATION CONTROL --------------------------------------
 True          Echo            - Echo input data to <RootName>.ech (flag)
 "FATAL"       AbortLevel      - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"}

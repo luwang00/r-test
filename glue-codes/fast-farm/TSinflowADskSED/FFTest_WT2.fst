@@ -1,5 +1,6 @@
 ------- OpenFAST INPUT FILE -------------------------------------------
 FAST Certification Test #26: NREL 5.0 MW Baseline Wind Turbine (Onshore)
+Standard      InputFormat     - Format of this file (switch) {Standard: module switches and input files; FreeForm: module and connection tables}
 ---------------------- SIMULATION CONTROL --------------------------------------
 False         Echo            - Echo input data to <RootName>.ech (flag)
 "FATAL"       AbortLevel      - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"}

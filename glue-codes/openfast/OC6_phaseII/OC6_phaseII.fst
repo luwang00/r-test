@@ -1,5 +1,6 @@
 ------- OpenFAST example INPUT FILE -------------------------------------------
 OpenFAST model: OC6 phase II. ElastoDyn+SubDyn approach for tower and monopile. Gravity-only case with still water. Definition of the system available here: https://www.nrel.gov/docs/fy21osti/79938.pdf. Results from the model should be similar to Figure 4 from https://onlinelibrary.wiley.com/doi/full/10.1002/we.2698    
+Standard      InputFormat     - Format of this file (switch) {Standard: module switches and input files; FreeForm: module and connection tables}
 ---------------------- SIMULATION CONTROL --------------------------------------
 False         Echo            - Echo input data to <RootName>.ech (flag)
 "FATAL"       AbortLevel      - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"}

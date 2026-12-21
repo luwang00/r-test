@@ -1,5 +1,6 @@
 ------- OpenFAST EXAMPLE INPUT FILE -------------------------------------------
 Floating MHK turbine, based on the RM1 tidal current rotor, twin-rotor system
+Standard      InputFormat     - Format of this file (switch) {Standard: module switches and input files; FreeForm: module and connection tables}
 ---------------------- SIMULATION CONTROL --------------------------------------
 False         Echo            - Echo input data to <RootName>.ech (flag)
 "FATAL"       AbortLevel      - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"}
