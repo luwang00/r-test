@@ -41,18 +41,18 @@ AD1       AeroDyn       "NRELOffshrBsline5MW_Onshore_AeroDyn.dat"
 SrvD1     ServoDyn      "NRELOffshrBsline5MW_Onshore_ServoDyn.dat"                    ED1   ! controller of the turbine of ED1
 ---------------------- CONNECTIONS ----------------------------------------------
         12   NumConnections  - Number of mesh connections (-)
-ED1.BladeRoot(1)   ->  BD1.Root            ! blade root motion to BeamDyn, root reaction back to ElastoDyn
-ED1.BladeRoot(2)   ->  BD2.Root
-ED1.BladeRoot(3)   ->  BD3.Root
-ED1.Hub            ->  AD1.Hub             ! hub motion to AeroDyn, hub loads back
-ED1.Nacelle        ->  AD1.Nacelle         ! nacelle motion to AeroDyn, nacelle loads back
-ED1.Tower          ->  AD1.Tower           ! tower motion to AeroDyn, tower loads back
-BD1.Blade          ->  AD1.Blade(1)        ! blade motion to AeroDyn, aerodynamic loads back to the blade
-BD2.Blade          ->  AD1.Blade(2)
-BD3.Blade          ->  AD1.Blade(3)
-ED1.BladeRoot(1)   ->  AD1.BladeRoot(1)    ! blade root motion to AeroDyn (motion only)
-ED1.BladeRoot(2)   ->  AD1.BladeRoot(2)
-ED1.BladeRoot(3)   ->  AD1.BladeRoot(3)
+ED1.BladeRoot(1)   <->  BD1.Root            ! blade root motion to BeamDyn, root reaction back to ElastoDyn
+ED1.BladeRoot(2)   <->  BD2.Root
+ED1.BladeRoot(3)   <->  BD3.Root
+ED1.Hub            <->  AD1.Hub             ! hub motion to AeroDyn, hub loads back
+ED1.Nacelle        <->  AD1.Nacelle         ! nacelle motion to AeroDyn, nacelle loads back
+ED1.Tower          <->  AD1.Tower           ! tower motion to AeroDyn, tower loads back
+BD1.Blade          <->  AD1.Blade(1)        ! blade motion to AeroDyn, aerodynamic loads back to the blade
+BD2.Blade          <->  AD1.Blade(2)
+BD3.Blade          <->  AD1.Blade(3)
+ED1.BladeRoot(1)   ->   AD1.BladeRoot(1)    ! blade root motion to AeroDyn (motion only)
+ED1.BladeRoot(2)   ->   AD1.BladeRoot(2)
+ED1.BladeRoot(3)   ->   AD1.BladeRoot(3)
 ---------------------- OUTPUT --------------------------------------------------
 True          SumPrint        - Print summary data to "<RootName>.sum" (flag)
           1   SttsTime        - Amount of time between screen status messages (s)

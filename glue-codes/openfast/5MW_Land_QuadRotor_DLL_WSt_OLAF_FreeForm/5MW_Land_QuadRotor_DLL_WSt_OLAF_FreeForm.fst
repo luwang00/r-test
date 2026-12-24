@@ -48,46 +48,46 @@ SrvD3     ServoDyn      "QuadRotor_ServoDyn_R3.dat"                             
 SrvD4     ServoDyn      "QuadRotor_ServoDyn_R4.dat"                                   ED4   ! controller of the turbine of ED4
 ---------------------- CONNECTIONS ----------------------------------------------
         40   NumConnections  - Number of mesh connections (-)
-ED1.Blade(1)       ->  AD1.Blade(1)        ! blade motion to AeroDyn, aerodynamic loads back to the blade
-ED1.Blade(2)       ->  AD1.Blade(2)
-ED1.Blade(3)       ->  AD1.Blade(3)
-ED1.Hub            ->  AD1.Hub             ! hub motion to AeroDyn, hub loads back
-ED1.Nacelle        ->  AD1.Nacelle         ! nacelle motion to AeroDyn, nacelle loads back
-ED1.Platform       ->  SD1.TP(1)           ! platform motion to a SubDyn transition piece, reaction back to ElastoDyn
-ED2.Blade(1)       ->  AD2.Blade(1)
-ED2.Blade(2)       ->  AD2.Blade(2)
-ED2.Blade(3)       ->  AD2.Blade(3)
-ED2.Hub            ->  AD2.Hub
-ED2.Nacelle        ->  AD2.Nacelle
-ED2.Platform       ->  SD1.TP(2)
-ED3.Blade(1)       ->  AD3.Blade(1)
-ED3.Blade(2)       ->  AD3.Blade(2)
-ED3.Blade(3)       ->  AD3.Blade(3)
-ED3.Hub            ->  AD3.Hub
-ED3.Nacelle        ->  AD3.Nacelle
-ED3.Platform       ->  SD1.TP(3)
-ED4.Blade(1)       ->  AD4.Blade(1)
-ED4.Blade(2)       ->  AD4.Blade(2)
-ED4.Blade(3)       ->  AD4.Blade(3)
-ED4.Hub            ->  AD4.Hub
-ED4.Nacelle        ->  AD4.Nacelle
-ED4.Platform       ->  SD1.TP(4)
-SD1.Nodes          ->  AD1.GS              ! support structure motion to AeroDyn, aerodynamic loads back to SubDyn
-ED4.BladeRoot(1)   ->  AD4.BladeRoot(1)    ! blade root motion to AeroDyn (motion only)
-ED4.BladeRoot(2)   ->  AD4.BladeRoot(2)
-ED4.BladeRoot(3)   ->  AD4.BladeRoot(3)
-SD1.Nodes          ->  AD4.GS
-ED3.BladeRoot(1)   ->  AD3.BladeRoot(1)
-ED3.BladeRoot(2)   ->  AD3.BladeRoot(2)
-ED3.BladeRoot(3)   ->  AD3.BladeRoot(3)
-SD1.Nodes          ->  AD3.GS
-ED2.BladeRoot(1)   ->  AD2.BladeRoot(1)
-ED2.BladeRoot(2)   ->  AD2.BladeRoot(2)
-ED2.BladeRoot(3)   ->  AD2.BladeRoot(3)
-SD1.Nodes          ->  AD2.GS
-ED1.BladeRoot(1)   ->  AD1.BladeRoot(1)
-ED1.BladeRoot(2)   ->  AD1.BladeRoot(2)
-ED1.BladeRoot(3)   ->  AD1.BladeRoot(3)
+ED1.Blade(1)       <->  AD1.Blade(1)        ! blade motion to AeroDyn, aerodynamic loads back to the blade
+ED1.Blade(2)       <->  AD1.Blade(2)
+ED1.Blade(3)       <->  AD1.Blade(3)
+ED1.Hub            <->  AD1.Hub             ! hub motion to AeroDyn, hub loads back
+ED1.Nacelle        <->  AD1.Nacelle         ! nacelle motion to AeroDyn, nacelle loads back
+ED1.Platform       <->  SD1.TP(1)           ! platform motion to a SubDyn transition piece, reaction back to ElastoDyn
+ED2.Blade(1)       <->  AD2.Blade(1)
+ED2.Blade(2)       <->  AD2.Blade(2)
+ED2.Blade(3)       <->  AD2.Blade(3)
+ED2.Hub            <->  AD2.Hub
+ED2.Nacelle        <->  AD2.Nacelle
+ED2.Platform       <->  SD1.TP(2)
+ED3.Blade(1)       <->  AD3.Blade(1)
+ED3.Blade(2)       <->  AD3.Blade(2)
+ED3.Blade(3)       <->  AD3.Blade(3)
+ED3.Hub            <->  AD3.Hub
+ED3.Nacelle        <->  AD3.Nacelle
+ED3.Platform       <->  SD1.TP(3)
+ED4.Blade(1)       <->  AD4.Blade(1)
+ED4.Blade(2)       <->  AD4.Blade(2)
+ED4.Blade(3)       <->  AD4.Blade(3)
+ED4.Hub            <->  AD4.Hub
+ED4.Nacelle        <->  AD4.Nacelle
+ED4.Platform       <->  SD1.TP(4)
+SD1.Nodes          <->  AD1.GS              ! support structure motion to AeroDyn, aerodynamic loads back to SubDyn
+ED4.BladeRoot(1)   ->   AD4.BladeRoot(1)    ! blade root motion to AeroDyn (motion only)
+ED4.BladeRoot(2)   ->   AD4.BladeRoot(2)
+ED4.BladeRoot(3)   ->   AD4.BladeRoot(3)
+SD1.Nodes          ->   AD4.GS
+ED3.BladeRoot(1)   ->   AD3.BladeRoot(1)
+ED3.BladeRoot(2)   ->   AD3.BladeRoot(2)
+ED3.BladeRoot(3)   ->   AD3.BladeRoot(3)
+SD1.Nodes          ->   AD3.GS
+ED2.BladeRoot(1)   ->   AD2.BladeRoot(1)
+ED2.BladeRoot(2)   ->   AD2.BladeRoot(2)
+ED2.BladeRoot(3)   ->   AD2.BladeRoot(3)
+SD1.Nodes          ->   AD2.GS
+ED1.BladeRoot(1)   ->   AD1.BladeRoot(1)
+ED1.BladeRoot(2)   ->   AD1.BladeRoot(2)
+ED1.BladeRoot(3)   ->   AD1.BladeRoot(3)
 ---------------------- OUTPUT --------------------------------------------------
 False         SumPrint        - Print summary data to "<RootName>.sum" (flag)
           1   SttsTime        - Amount of time between screen status messages (s)
