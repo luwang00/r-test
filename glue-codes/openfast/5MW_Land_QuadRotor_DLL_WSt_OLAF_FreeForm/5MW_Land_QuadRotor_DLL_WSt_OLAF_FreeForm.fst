@@ -72,19 +72,19 @@ ED4.Blade(3)       <->  AD4.Blade(3)
 ED4.Hub            <->  AD4.Hub
 ED4.Nacelle        <->  AD4.Nacelle
 ED4.Platform       <->  SD1.TP(4)
-SD1.Nodes          <->  AD1.GS              ! support structure motion to AeroDyn, aerodynamic loads back to SubDyn
+SD1.StructNodes    <->  AD1.GS              ! support structure motion to AeroDyn, aerodynamic loads back to SubDyn
 ED4.BladeRoot(1)   ->   AD4.BladeRoot(1)    ! blade root motion to AeroDyn (motion only)
 ED4.BladeRoot(2)   ->   AD4.BladeRoot(2)
 ED4.BladeRoot(3)   ->   AD4.BladeRoot(3)
-SD1.Nodes          ->   AD4.GS
+SD1.StructNodes    ->   AD4.GS
 ED3.BladeRoot(1)   ->   AD3.BladeRoot(1)
 ED3.BladeRoot(2)   ->   AD3.BladeRoot(2)
 ED3.BladeRoot(3)   ->   AD3.BladeRoot(3)
-SD1.Nodes          ->   AD3.GS
+SD1.StructNodes    ->   AD3.GS
 ED2.BladeRoot(1)   ->   AD2.BladeRoot(1)
 ED2.BladeRoot(2)   ->   AD2.BladeRoot(2)
 ED2.BladeRoot(3)   ->   AD2.BladeRoot(3)
-SD1.Nodes          ->   AD2.GS
+SD1.StructNodes    ->   AD2.GS
 ED1.BladeRoot(1)   ->   AD1.BladeRoot(1)
 ED1.BladeRoot(2)   ->   AD1.BladeRoot(2)
 ED1.BladeRoot(3)   ->   AD1.BladeRoot(3)
